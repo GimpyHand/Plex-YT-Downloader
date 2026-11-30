@@ -1,6 +1,6 @@
 # Media DL
 
-Beta 0.5. Paste one or more video links and save a merged video, a FLAC, or both to the same folder.
+Version 1.0.0. Paste one or more video links and save a merged video, a FLAC, or both to the same folder.
 
 ## Install
 
